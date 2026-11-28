@@ -3,7 +3,7 @@
     "gfiore.com": {
       "description": "My personal website: experience, projects, findings, and favorites.",
       "language": "TypeScript",
-      "pushedAt": "2026-11-27T21:22:38.000Z",
+      "pushedAt": "2026-11-28T07:55:40.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/gfiore.com"
     },
@@ -128,16 +128,6 @@
     }
   },
   "issues": {
-    "nodejs/node#66853": {
-      "state": "open",
-      "url": "https://github.com/nodejs/node/issues/66853",
-      "updatedAt": "2026-11-27T21:25:42.000Z"
-    },
-    "oapi-codegen/nethttp-middleware#89": {
-      "state": "open",
-      "url": "https://github.com/oapi-codegen/nethttp-middleware/issues/89",
-      "updatedAt": "2026-10-24T11:09:52.000Z"
-    },
     "mafintosh/tar-fs#122": {
       "state": "open",
       "url": "https://github.com/mafintosh/tar-fs/issues/122",
@@ -147,9 +137,26 @@
       "state": "closed",
       "url": "https://github.com/follow-redirects/follow-redirects/issues/294",
       "updatedAt": "2026-10-22T15:08:10.000Z"
+    },
+    "oapi-codegen/nethttp-middleware#89": {
+      "state": "open",
+      "url": "https://github.com/oapi-codegen/nethttp-middleware/issues/89",
+      "updatedAt": "2026-10-24T11:09:52.000Z"
+    },
+    "nodejs/node#66853": {
+      "state": "open",
+      "url": "https://github.com/nodejs/node/issues/66853",
+      "updatedAt": "2026-11-27T21:25:42.000Z"
     }
   },
   "contributions": [
+    {
+      "title": "limits.headerPairs is documented but ignored; header pair 2000 is silently dropped",
+      "url": "https://github.com/mscdex/busboy/issues/388",
+      "repository": "mscdex/busboy",
+      "action": "Public report",
+      "occurredAt": "2026-10-21T14:39:37.000Z"
+    },
     {
       "title": "Async x() never settles when a symlink linkpath resolves to a parent directory",
       "url": "https://github.com/isaacs/node-tar/issues/469",
@@ -163,13 +170,6 @@
       "repository": "srikanth-lingala/zip4j",
       "action": "Public report",
       "occurredAt": "2026-10-23T22:56:40.000Z"
-    },
-    {
-      "title": "unevaluatedProperties ignores prototype-named properties (dynamic tracker uses a plain object)",
-      "url": "https://github.com/ajv-validator/ajv/issues/2685",
-      "repository": "ajv-validator/ajv",
-      "action": "Public report",
-      "occurredAt": "2026-10-21T19:59:37.000Z"
     }
   ],
   "latestRelease": {
@@ -178,6 +178,6 @@
     "url": "https://github.com/Figo5/sqlsage/releases/tag/v0.2.2",
     "publishedAt": "2026-10-15T12:18:01.000Z"
   },
-  "fetchedAt": "2026-11-28T07:55:39.015Z",
+  "fetchedAt": "2026-11-28T20:11:24.200Z",
   "stale": false
 }
