@@ -1,9 +1,37 @@
 {
   "repositories": {
+    "ladybird": {
+      "description": "Truly independent web browser",
+      "language": null,
+      "pushedAt": "2026-12-04T15:43:11.000Z",
+      "archived": false,
+      "url": "https://github.com/Figo5/ladybird"
+    },
+    "edgeterminal": {
+      "description": "Local NFL research beta: compare prices, inspect experimental projections, and track saved forecasts.",
+      "language": "Python",
+      "pushedAt": "2026-12-04T14:58:48.000Z",
+      "archived": false,
+      "url": "https://github.com/Figo5/edgeterminal"
+    },
+    "fairwayos": {
+      "description": "Golf-video analysis prototype: automatic ball, clubhead, golfer and cup tracking with motion analytics.",
+      "language": "Python",
+      "pushedAt": "2026-12-04T14:55:58.000Z",
+      "archived": false,
+      "url": "https://github.com/Figo5/fairwayos"
+    },
+    "sqlsage": {
+      "description": "PostgreSQL query analysis and rewrite suggestions.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-04T12:54:37.000Z",
+      "archived": false,
+      "url": "https://github.com/Figo5/sqlsage"
+    },
     "gfiore.com": {
       "description": "My personal website: experience, projects, findings, and favorites.",
       "language": "TypeScript",
-      "pushedAt": "2026-12-03T07:34:30.000Z",
+      "pushedAt": "2026-12-04T12:40:41.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/gfiore.com"
     },
@@ -13,20 +41,6 @@
       "pushedAt": "2026-11-18T18:14:36.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/lab-in-a-box"
-    },
-    "edgeterminal": {
-      "description": "Local NFL research beta: compare prices, inspect experimental projections, and track saved forecasts.",
-      "language": "Python",
-      "pushedAt": "2026-11-18T16:53:41.000Z",
-      "archived": false,
-      "url": "https://github.com/Figo5/edgeterminal"
-    },
-    "sqlsage": {
-      "description": "PostgreSQL query analysis and rewrite suggestions.",
-      "language": "TypeScript",
-      "pushedAt": "2026-11-18T16:53:21.000Z",
-      "archived": false,
-      "url": "https://github.com/Figo5/sqlsage"
     },
     "borrow": {
       "description": "Native Swift app for rehearsing and diagnosing unattended local tasks on macOS.",
@@ -55,13 +69,6 @@
       "pushedAt": "2026-11-18T14:55:15.000Z",
       "archived": true,
       "url": "https://github.com/Figo5/worldhand"
-    },
-    "fairwayos": {
-      "description": "Golf-video analysis prototype: automatic ball, clubhead, golfer and cup tracking with motion analytics.",
-      "language": "Python",
-      "pushedAt": "2026-11-18T14:45:57.000Z",
-      "archived": false,
-      "url": "https://github.com/Figo5/fairwayos"
     },
     "gmail-tidy": {
       "description": "Privacy-conscious Gmail cleanup CLI using declarative, non-destructive rules",
@@ -128,16 +135,6 @@
     }
   },
   "issues": {
-    "oapi-codegen/nethttp-middleware#89": {
-      "state": "open",
-      "url": "https://github.com/oapi-codegen/nethttp-middleware/issues/89",
-      "updatedAt": "2026-10-24T11:09:52.000Z"
-    },
-    "mafintosh/tar-fs#122": {
-      "state": "open",
-      "url": "https://github.com/mafintosh/tar-fs/issues/122",
-      "updatedAt": "2026-10-23T18:17:28.000Z"
-    },
     "follow-redirects/follow-redirects#294": {
       "state": "closed",
       "url": "https://github.com/follow-redirects/follow-redirects/issues/294",
@@ -147,29 +144,39 @@
       "state": "open",
       "url": "https://github.com/nodejs/node/issues/66853",
       "updatedAt": "2026-11-27T21:25:42.000Z"
+    },
+    "oapi-codegen/nethttp-middleware#89": {
+      "state": "open",
+      "url": "https://github.com/oapi-codegen/nethttp-middleware/issues/89",
+      "updatedAt": "2026-10-24T11:09:52.000Z"
+    },
+    "mafintosh/tar-fs#122": {
+      "state": "open",
+      "url": "https://github.com/mafintosh/tar-fs/issues/122",
+      "updatedAt": "2026-10-23T18:17:28.000Z"
     }
   },
   "contributions": [
     {
-      "title": "limits.headerPairs is documented but ignored; header pair 2000 is silently dropped",
-      "url": "https://github.com/mscdex/busboy/issues/388",
-      "repository": "mscdex/busboy",
+      "title": "LibWeb: Multiple ideographic spaces at a wrap point split CJK text onto one-ideograph lines under pre-wrap and break-spaces",
+      "url": "https://github.com/LadybirdBrowser/ladybird/issues/17044",
+      "repository": "LadybirdBrowser/ladybird",
       "action": "Public report",
-      "occurredAt": "2026-10-21T14:39:37.000Z"
+      "occurredAt": "2026-12-04T20:32:14.000Z"
     },
     {
-      "title": "Async x() never settles when a symlink linkpath resolves to a parent directory",
-      "url": "https://github.com/isaacs/node-tar/issues/469",
-      "repository": "isaacs/node-tar",
+      "title": "LibWeb: text-transform: capitalize treats text after an empty out-of-flow span as a new word",
+      "url": "https://github.com/LadybirdBrowser/ladybird/issues/17043",
+      "repository": "LadybirdBrowser/ladybird",
       "action": "Public report",
-      "occurredAt": "2026-10-21T14:10:52.000Z"
+      "occurredAt": "2026-12-04T20:32:11.000Z"
     },
     {
-      "title": "extractAll writes through a pre-existing dangling destination symlink (canonical-path guard bypass)",
-      "url": "https://github.com/srikanth-lingala/zip4j/issues/594",
-      "repository": "srikanth-lingala/zip4j",
+      "title": "LibWeb: text-indent is applied to an anonymous block box that follows a block-level sibling",
+      "url": "https://github.com/LadybirdBrowser/ladybird/issues/17041",
+      "repository": "LadybirdBrowser/ladybird",
       "action": "Public report",
-      "occurredAt": "2026-10-23T22:56:40.000Z"
+      "occurredAt": "2026-12-04T19:38:51.000Z"
     }
   ],
   "latestRelease": {
@@ -178,6 +185,6 @@
     "url": "https://github.com/Figo5/sqlsage/releases/tag/v0.2.2",
     "publishedAt": "2026-10-15T12:18:01.000Z"
   },
-  "fetchedAt": "2026-12-04T07:58:47.987Z",
+  "fetchedAt": "2026-12-04T20:55:07.992Z",
   "stale": false
 }
