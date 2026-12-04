@@ -9,7 +9,7 @@ import { FEATURED_PROJECT_URLS } from "./featured-projects/projects";
 type FavoriteCategory = "albums" | "movies" | "courses";
 
 type Project = { name: string; description: string; stack: string; url?: string; linkLabel?: string; stage?: string; notes?: string[] };
-type Finding = { project: string; title: string; description: string; outcome: string; url: string; number: string; reference?: { label: string; url: string } };
+type Finding = { project: string; title: string; description: string; outcome: string; url: string; number: string; numberUrl?: string; reference?: { label: string; url: string } };
 
 const projects: Project[] = [
   { name: "FairwayOS", description: "A golf-video analysis prototype for tracking the ball, clubhead, golfer, and cup.", stack: "Python · Computer vision", url: "https://github.com/Figo5/fairwayos", stage: "Prototype" },
@@ -24,11 +24,30 @@ const projects: Project[] = [
 ];
 
 const findings: Finding[] = [
-  { project: "Hono & node-server", title: "Static-file middleware bypass", description: "Found and reproduced a path-decoding gap that could bypass prefix-specific authentication middleware when allowPercentInPath is enabled. Published Medium advisories credit Figo5 as reporter in both packages, with fixes released in hono 4.13.18 and @hono/node-server 2.1.7.", outcome: "Both packages fixed · Nov 11, 2026", url: "https://github.com/honojs/hono/security/advisories/GHSA-74fm-fwc7-3fwp", number: "GHSA-74fm-fwc7-3fwp", reference: { label: "node-server advisory", url: "https://github.com/honojs/node-server/security/advisories/GHSA-fj57-4f93-cfw6" } },
+  {
+    project: "node-tar",
+    title: "Archive extraction symlink bypass",
+    description: "Reported that archive extraction could create a symbolic link pointing outside the destination directory. The published advisory credits Figo5 as the reporter.",
+    outcome: "Fixed in 8.0.0 · Nov 28, 2026",
+    url: "https://github.com/isaacs/node-tar/security/advisories/GHSA-jmj2-9c5q-vw73",
+    number: "CVE-2026-140245",
+    numberUrl: "https://www.cve.org/CVERecord?id=CVE-2026-140245",
+    reference: { label: "8.0.0 release notes", url: "https://github.com/isaacs/node-tar/releases/tag/v8.0.0" },
+  },
+  {
+    project: "node-tar",
+    title: "Archive extraction hang",
+    description: "Reported an extraction hang involving symbolic links. The maintainer fixed it in 8.0.0 and added regression tests based on the report.",
+    outcome: "Fixed in 8.0.0 · Nov 28, 2026",
+    url: "https://github.com/isaacs/node-tar/issues/469",
+    number: "#469",
+    reference: { label: "Maintainer response", url: "https://github.com/isaacs/node-tar/issues/469#issuecomment-7233103883" },
+  },
+  { project: "Hono & node-server", title: "Static-file middleware bypass", description: "Found and reproduced a path-decoding gap that could bypass prefix-specific authentication middleware when allowPercentInPath is enabled. Published Medium advisories credit Figo5 as reporter in both packages, with fixes released in hono 4.13.18 and @hono/node-server 2.1.7.", outcome: "Both packages fixed · Nov 11, 2026", url: "https://github.com/honojs/hono/security/advisories/GHSA-74fm-fwc7-3fwp", number: "CVE-2026-137483", numberUrl: "https://www.cve.org/CVERecord?id=CVE-2026-137483", reference: { label: "node-server advisory", url: "https://github.com/honojs/node-server/security/advisories/GHSA-fj57-4f93-cfw6" } },
   { project: "adm-zip", title: "ZIP entry-name validation bypass", description: "Found and reproduced a mismatch between ZIP entry validation and extraction. The published CVE credits Giovanni Fiore (Figo5) as the finder.", outcome: "CVE finder credit · Nov 9, 2026", url: "https://www.cve.org/CVERecord?id=CVE-2026-116137", number: "CVE-2026-116137", reference: { label: "Public report", url: "https://github.com/cthackers/adm-zip/issues/587" } },
   { project: "simple-git", title: "Command-execution guard coverage", description: "Reported a gap in command-execution guards. The maintainer acknowledged my report in the fix and thanked Figo5 in the 4.1.0 release notes.", outcome: "Fixed in 4.1.0 · Nov 16, 2026", url: "https://github.com/steveukx/git-js/pull/1206", number: "PR #1206", reference: { label: "4.1.0 release notes", url: "https://github.com/steveukx/git-js/releases/tag/simple-git%404.1.0" } },
   { project: "mcp-sanitizer", title: "Exported validator fix gaps", description: "Found and reproduced an incomplete fix in the exported URL and file-path validators. The maintainer fixed it in 1.4.2 and published a High advisory with reporter credit.", outcome: "Fixed in 1.4.2 · Oct 31, 2026", url: "https://github.com/starman69/mcp-sanitizer/security/advisories/GHSA-v25x-53wq-6r99", number: "GHSA-v25x-53wq-6r99", reference: { label: "Merged fix", url: "https://github.com/starman69/mcp-sanitizer/pull/14" } },
-  { project: "SiYuan", title: "Skill-download SSRF bypass", description: "Found and reproduced a skill-download path that bypassed server-side request forgery protections. The published Medium advisory credits Figo5 as reporter and identifies the now-released v3.8.10 as patched.", outcome: "Patched release available · v3.8.10", url: "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-6pg3-pqxw-jm82", number: "GHSA-6pg3-pqxw-jm82", reference: { label: "v3.8.10 release", url: "https://github.com/siyuan-note/siyuan/releases/tag/v3.8.10" } },
+  { project: "SiYuan", title: "Skill-download SSRF bypass", description: "Found and reproduced a skill-download path that bypassed server-side request forgery protections. The published Medium advisory credits Figo5 as reporter and identifies the now-released v3.8.10 as patched.", outcome: "Patched release available · v3.8.10", url: "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-6pg3-pqxw-jm82", number: "CVE-2026-126393", numberUrl: "https://www.cve.org/CVERecord?id=CVE-2026-126393", reference: { label: "v3.8.10 release", url: "https://github.com/siyuan-note/siyuan/releases/tag/v3.8.10" } },
   { project: "qs", title: "Object-input prototype assignment", description: "Found and reproduced a parsing regression that assigned an attacker-controlled prototype. The upstream fix references my report and copies the key as data.", outcome: "Fix merged · Oct 27, 2026", url: "https://github.com/ljharb/qs/issues/633", number: "#633", reference: { label: "Merged fix", url: "https://github.com/ljharb/qs/pull/636" } },
 ];
 
@@ -87,8 +106,8 @@ export default function Portfolio({ initialProfile: profile, github }: { initial
             <aside className="findings-column" aria-labelledby="findings-title">
               <div className="column-heading"><h2 id="findings-title">Security research</h2><a className="subtle-link" href="https://github.com/Figo5" target="_blank" rel="noopener noreferrer">GitHub</a></div>
               <p className="column-intro">Public reports, finder credits, and upstream acknowledgments. Each entry states its current outcome.</p>
-              <div className="findings-list">{findings.map(finding => <article className="finding-row" key={finding.url}><div className="finding-label"><span>{finding.project}</span><a href={finding.url} target="_blank" rel="noopener noreferrer" aria-label={`${finding.project} report ${finding.number}`}>{finding.number}</a></div><h3><a href={finding.url} target="_blank" rel="noopener noreferrer">{finding.title}</a></h3><p>{finding.description}</p><div className="finding-footer"><span>{finding.outcome}</span>{finding.reference && <a href={finding.reference.url} target="_blank" rel="noopener noreferrer">{finding.reference.label}</a>}</div></article>)}</div>
-              <p className="dated-note">Reports reviewed November 16, 2026.</p>
+              <div className="findings-list">{findings.map(finding => <article className="finding-row" key={finding.url}><div className="finding-label"><span>{finding.project}</span><a href={finding.numberUrl ?? finding.url} target="_blank" rel="noopener noreferrer" aria-label={`${finding.project} report ${finding.number}`}>{finding.number}</a></div><h3><a href={finding.url} target="_blank" rel="noopener noreferrer">{finding.title}</a></h3><p>{finding.description}</p><div className="finding-footer"><span>{finding.outcome}</span>{finding.reference && <a href={finding.reference.url} target="_blank" rel="noopener noreferrer">{finding.reference.label}</a>}</div></article>)}</div>
+              <p className="dated-note">Reports reviewed December 4, 2026.</p>
             </aside>
 
             <div className="projects-column">
