@@ -1,5 +1,12 @@
 {
   "repositories": {
+    "gfiore.com": {
+      "description": "My personal website: experience, projects, findings, and favorites.",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-04T20:55:10.000Z",
+      "archived": false,
+      "url": "https://github.com/Figo5/gfiore.com"
+    },
     "ladybird": {
       "description": "Truly independent web browser",
       "language": null,
@@ -27,13 +34,6 @@
       "pushedAt": "2026-12-04T12:54:37.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/sqlsage"
-    },
-    "gfiore.com": {
-      "description": "My personal website: experience, projects, findings, and favorites.",
-      "language": "TypeScript",
-      "pushedAt": "2026-12-04T12:40:41.000Z",
-      "archived": false,
-      "url": "https://github.com/Figo5/gfiore.com"
     },
     "lab-in-a-box": {
       "description": "A local Docker lab for security practice.",
@@ -140,6 +140,11 @@
       "url": "https://github.com/follow-redirects/follow-redirects/issues/294",
       "updatedAt": "2026-10-22T15:08:10.000Z"
     },
+    "mafintosh/tar-fs#122": {
+      "state": "open",
+      "url": "https://github.com/mafintosh/tar-fs/issues/122",
+      "updatedAt": "2026-10-23T18:17:28.000Z"
+    },
     "nodejs/node#66853": {
       "state": "open",
       "url": "https://github.com/nodejs/node/issues/66853",
@@ -149,11 +154,6 @@
       "state": "open",
       "url": "https://github.com/oapi-codegen/nethttp-middleware/issues/89",
       "updatedAt": "2026-10-24T11:09:52.000Z"
-    },
-    "mafintosh/tar-fs#122": {
-      "state": "open",
-      "url": "https://github.com/mafintosh/tar-fs/issues/122",
-      "updatedAt": "2026-10-23T18:17:28.000Z"
     }
   },
   "contributions": [
@@ -185,6 +185,6 @@
     "url": "https://github.com/Figo5/sqlsage/releases/tag/v0.2.2",
     "publishedAt": "2026-10-15T12:18:01.000Z"
   },
-  "fetchedAt": "2026-12-04T20:55:07.992Z",
+  "fetchedAt": "2026-12-05T07:55:11.190Z",
   "stale": false
 }
