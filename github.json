@@ -3,7 +3,7 @@
     "gfiore.com": {
       "description": "My personal website: experience, projects, findings, and favorites.",
       "language": "TypeScript",
-      "pushedAt": "2026-12-09T11:33:11.000Z",
+      "pushedAt": "2026-12-10T03:11:56.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/gfiore.com"
     },
@@ -140,15 +140,15 @@
       "url": "https://github.com/oapi-codegen/nethttp-middleware/issues/89",
       "updatedAt": "2026-10-24T11:09:52.000Z"
     },
-    "mafintosh/tar-fs#122": {
-      "state": "open",
-      "url": "https://github.com/mafintosh/tar-fs/issues/122",
-      "updatedAt": "2026-10-23T18:17:28.000Z"
-    },
     "follow-redirects/follow-redirects#294": {
       "state": "closed",
       "url": "https://github.com/follow-redirects/follow-redirects/issues/294",
       "updatedAt": "2026-10-22T15:08:10.000Z"
+    },
+    "mafintosh/tar-fs#122": {
+      "state": "open",
+      "url": "https://github.com/mafintosh/tar-fs/issues/122",
+      "updatedAt": "2026-10-23T18:17:28.000Z"
     },
     "nodejs/node#66853": {
       "state": "open",
@@ -157,6 +157,13 @@
     }
   },
   "contributions": [
+    {
+      "title": "extractAllTo silently drops an entry when two names normalize to the same path",
+      "url": "https://github.com/cthackers/adm-zip/issues/587",
+      "repository": "cthackers/adm-zip",
+      "action": "Public report",
+      "occurredAt": "2026-10-21T15:55:06.000Z"
+    },
     {
       "title": "LibWeb: Multiple ideographic spaces at a wrap point split CJK text onto one-ideograph lines under pre-wrap and break-spaces",
       "url": "https://github.com/LadybirdBrowser/ladybird/issues/17044",
@@ -170,13 +177,6 @@
       "repository": "LadybirdBrowser/ladybird",
       "action": "Public report",
       "occurredAt": "2026-12-04T20:32:11.000Z"
-    },
-    {
-      "title": "LibWeb: text-indent is applied to an anonymous block box that follows a block-level sibling",
-      "url": "https://github.com/LadybirdBrowser/ladybird/issues/17041",
-      "repository": "LadybirdBrowser/ladybird",
-      "action": "Public report",
-      "occurredAt": "2026-12-04T19:38:51.000Z"
     }
   ],
   "latestRelease": {
@@ -185,6 +185,6 @@
     "url": "https://github.com/Figo5/sqlsage/releases/tag/v0.2.2",
     "publishedAt": "2026-10-15T12:18:01.000Z"
   },
-  "fetchedAt": "2026-12-10T03:11:54.416Z",
+  "fetchedAt": "2026-12-10T22:54:44.355Z",
   "stale": false
 }
