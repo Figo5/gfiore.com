@@ -3,7 +3,7 @@
     "gfiore.com": {
       "description": "My personal website: experience, projects, findings, and favorites.",
       "language": "TypeScript",
-      "pushedAt": "2026-12-14T14:17:48.000Z",
+      "pushedAt": "2026-12-15T14:00:12.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/gfiore.com"
     },
@@ -135,10 +135,10 @@
     }
   },
   "issues": {
-    "follow-redirects/follow-redirects#294": {
-      "state": "closed",
-      "url": "https://github.com/follow-redirects/follow-redirects/issues/294",
-      "updatedAt": "2026-10-22T15:08:10.000Z"
+    "mafintosh/tar-fs#122": {
+      "state": "open",
+      "url": "https://github.com/mafintosh/tar-fs/issues/122",
+      "updatedAt": "2026-10-23T18:17:28.000Z"
     },
     "oapi-codegen/nethttp-middleware#89": {
       "state": "open",
@@ -150,10 +150,10 @@
       "url": "https://github.com/nodejs/node/issues/66853",
       "updatedAt": "2026-11-27T21:25:42.000Z"
     },
-    "mafintosh/tar-fs#122": {
-      "state": "open",
-      "url": "https://github.com/mafintosh/tar-fs/issues/122",
-      "updatedAt": "2026-10-23T18:17:28.000Z"
+    "follow-redirects/follow-redirects#294": {
+      "state": "closed",
+      "url": "https://github.com/follow-redirects/follow-redirects/issues/294",
+      "updatedAt": "2026-10-22T15:08:10.000Z"
     }
   },
   "contributions": [
@@ -185,6 +185,6 @@
     "url": "https://github.com/Figo5/sqlsage/releases/tag/v0.2.2",
     "publishedAt": "2026-10-15T12:18:01.000Z"
   },
-  "fetchedAt": "2026-12-15T14:00:10.183Z",
+  "fetchedAt": "2026-12-16T08:38:49.529Z",
   "stale": false
 }
