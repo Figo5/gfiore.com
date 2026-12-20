@@ -3,7 +3,7 @@
     "gfiore.com": {
       "description": "My personal website: experience, projects, findings, and favorites.",
       "language": "TypeScript",
-      "pushedAt": "2026-12-19T21:24:48.000Z",
+      "pushedAt": "2026-12-20T05:10:16.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/gfiore.com"
     },
@@ -192,6 +192,6 @@
     "url": "https://github.com/Figo5/sqlsage/releases/tag/v0.2.2",
     "publishedAt": "2026-10-15T12:18:01.000Z"
   },
-  "fetchedAt": "2026-12-20T05:10:14.661Z",
+  "fetchedAt": "2026-12-20T12:27:02.946Z",
   "stale": false
 }
