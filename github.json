@@ -3,7 +3,7 @@
     "gfiore.com": {
       "description": "My personal website: experience, projects, findings, and favorites.",
       "language": "TypeScript",
-      "pushedAt": "2026-12-25T13:56:54.000Z",
+      "pushedAt": "2026-12-25T22:59:23.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/gfiore.com"
     },
@@ -152,18 +152,25 @@
       "url": "https://github.com/oapi-codegen/nethttp-middleware/issues/89",
       "updatedAt": "2026-10-24T11:09:52.000Z"
     },
-    "nodejs/node#66853": {
-      "state": "open",
-      "url": "https://github.com/nodejs/node/issues/66853",
-      "updatedAt": "2026-12-22T13:42:17.000Z"
-    },
     "follow-redirects/follow-redirects#294": {
       "state": "closed",
       "url": "https://github.com/follow-redirects/follow-redirects/issues/294",
       "updatedAt": "2026-10-22T15:08:10.000Z"
+    },
+    "nodejs/node#66853": {
+      "state": "open",
+      "url": "https://github.com/nodejs/node/issues/66853",
+      "updatedAt": "2026-12-22T13:42:17.000Z"
     }
   },
   "contributions": [
+    {
+      "title": "unevaluatedProperties ignores prototype-named properties (dynamic tracker uses a plain object)",
+      "url": "https://github.com/ajv-validator/ajv/issues/2685",
+      "repository": "ajv-validator/ajv",
+      "action": "Public report",
+      "occurredAt": "2026-10-21T19:59:37.000Z"
+    },
     {
       "title": "extractAllTo silently drops an entry when two names normalize to the same path",
       "url": "https://github.com/cthackers/adm-zip/issues/587",
@@ -177,13 +184,6 @@
       "repository": "LadybirdBrowser/ladybird",
       "action": "Public report",
       "occurredAt": "2026-12-04T20:32:14.000Z"
-    },
-    {
-      "title": "LibWeb: text-transform: capitalize treats text after an empty out-of-flow span as a new word",
-      "url": "https://github.com/LadybirdBrowser/ladybird/issues/17043",
-      "repository": "LadybirdBrowser/ladybird",
-      "action": "Public report",
-      "occurredAt": "2026-12-04T20:32:11.000Z"
     }
   ],
   "latestRelease": {
@@ -192,6 +192,6 @@
     "url": "https://github.com/Figo5/sqlsage/releases/tag/v0.2.2",
     "publishedAt": "2026-10-15T12:18:01.000Z"
   },
-  "fetchedAt": "2026-12-25T22:59:21.920Z",
+  "fetchedAt": "2026-12-26T06:00:11.071Z",
   "stale": false
 }
