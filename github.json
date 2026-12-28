@@ -3,7 +3,7 @@
     "gfiore.com": {
       "description": "My personal website: experience, projects, findings, and favorites.",
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T22:22:03.000Z",
+      "pushedAt": "2026-12-28T06:46:37.000Z",
       "archived": false,
       "url": "https://github.com/Figo5/gfiore.com"
     },
@@ -165,13 +165,6 @@
   },
   "contributions": [
     {
-      "title": "unevaluatedProperties ignores prototype-named properties (dynamic tracker uses a plain object)",
-      "url": "https://github.com/ajv-validator/ajv/issues/2685",
-      "repository": "ajv-validator/ajv",
-      "action": "Public report",
-      "occurredAt": "2026-10-21T19:59:37.000Z"
-    },
-    {
       "title": "extractAllTo silently drops an entry when two names normalize to the same path",
       "url": "https://github.com/cthackers/adm-zip/issues/587",
       "repository": "cthackers/adm-zip",
@@ -179,11 +172,18 @@
       "occurredAt": "2026-10-21T15:55:06.000Z"
     },
     {
-      "title": "LibWeb: Multiple ideographic spaces at a wrap point split CJK text onto one-ideograph lines under pre-wrap and break-spaces",
-      "url": "https://github.com/LadybirdBrowser/ladybird/issues/17044",
-      "repository": "LadybirdBrowser/ladybird",
+      "title": "wallet: check v2 proof quality before hashing reward-chain blocks",
+      "url": "https://github.com/Chia-Network/chia-blockchain/pull/21618",
+      "repository": "Chia-Network/chia-blockchain",
+      "action": "Pull request",
+      "occurredAt": "2026-11-03T13:46:04.000Z"
+    },
+    {
+      "title": "unevaluatedProperties ignores prototype-named properties (dynamic tracker uses a plain object)",
+      "url": "https://github.com/ajv-validator/ajv/issues/2685",
+      "repository": "ajv-validator/ajv",
       "action": "Public report",
-      "occurredAt": "2026-12-04T20:32:14.000Z"
+      "occurredAt": "2026-10-21T19:59:37.000Z"
     }
   ],
   "latestRelease": {
@@ -192,6 +192,6 @@
     "url": "https://github.com/Figo5/sqlsage/releases/tag/v0.2.2",
     "publishedAt": "2026-10-15T12:18:01.000Z"
   },
-  "fetchedAt": "2026-12-28T06:46:35.420Z",
+  "fetchedAt": "2026-12-28T22:33:52.154Z",
   "stale": false
 }
